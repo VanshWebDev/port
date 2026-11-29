@@ -63,9 +63,9 @@ export default function Footer() {
 						<li><h4>Social</h4></li>
 						<li className={css.socialList}>
 							{
-							content.social.map( ({ url, icon }, index) => {
+							content.social.map( ({ url, icon, label }, index) => {
 								return (
-									<a  key={index} href={url} rel="noreferrer" target="_blank"><i className={`fa-brands fa-${icon}`} style={{fontSize:'20px'}}></i></a>
+									<a key={index} href={url} rel="me noopener noreferrer" target="_blank" aria-label={label} title={label}><i className={`fa-brands fa-${icon}`} style={{fontSize:'20px'}} aria-hidden="true"></i></a>
 								)
 							})
 							}

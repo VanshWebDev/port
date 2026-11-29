@@ -20,7 +20,7 @@
 	"links": [
 		{ 
 			"person": "Mail us on",
-			"link": "mailto: vanshvanshkumar39@gmail.com",
+			"link": "mailto:vanshvanshkumar39@gmail.com",
 			"note": "vanshvanshkumar39@gmail.com."
 		}
 	],
@@ -28,19 +28,23 @@
 	"social": [
 		{
 			"url": "https://www.linkedin.com/in/vansh-kumar-/",
-			"icon": "linkedin"
+			"icon": "linkedin",
+			"label": "Vansh Kumar on LinkedIn"
 		},
 		{
 			"url": "https://github.com/VanshWebDev",
-			"icon": "github"
+			"icon": "github",
+			"label": "Vansh Kumar (VanshWebDev) on GitHub"
 		},
 		{
 			"url": "https://www.instagram.com/kumar_vanshx/",
-			"icon": "instagram"
+			"icon": "instagram",
+			"label": "vanshx content creator on Instagram (@kumar_vanshx)"
 		},
 		{
 			"url": "https://www.hackerrank.com/profile/vanshvanshkumar1",
-            "icon": "hackerrank"
+            "icon": "hackerrank",
+            "label": "Vansh Kumar on HackerRank"
 		}
 	]
 }

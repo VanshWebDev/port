@@ -1,3 +1,4 @@
+import Head from 'next/head'
 import { useState, useEffect } from "react"
 
 import Recent 		from '../../components/sections/articles/recent'
@@ -11,6 +12,7 @@ import settings 	from '../../content/_settings.json'
 export default function Articles({ mediumArticles }) {
 	return (
 		<>
+			<Head><meta name="robots" content="noindex, follow" /></Head>
 			<Color colors={colors} />
 			<Recent mediumArticles={mediumArticles}/>
 		</>

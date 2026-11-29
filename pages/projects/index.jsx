@@ -1,3 +1,4 @@
+import Head from 'next/head'
 // Sections
 import GitRecentProjects from '../../components/sections/projects/recent'
 import FeaturedProjects from '../../components/sections/projects/featured'
@@ -11,6 +12,12 @@ import colors from '../../content/projects/_colors.json'
 export default function Projects({ user, repos }) {
 	return (
 		<>
+		<Head>
+			<title>Projects | Vansh Kumar (vanshx), Full Stack & IoT Engineer</title>
+			<meta name="description" content="Projects by Vansh Kumar (vanshx): IoT and full stack systems used by Indian Railway, built with React, Node.js, MongoDB, Python, Raspberry Pi and AWS." />
+			<meta property="og:title" content="Projects | Vansh Kumar (vanshx)" />
+			<meta property="og:description" content="IoT and full stack projects by Vansh Kumar, used by Indian Railway." />
+		</Head>
 		<Color colors={colors} />
 		<FeaturedProjects />
 		<GitRecentProjects user={user} repos={repos} />

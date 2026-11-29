@@ -83,17 +83,18 @@ export default function Hero() {
           </p>
         </section>
         <section>
-          <button
-            className={`button ${button.primary}`}
-            onClick={() => window.open(content.buttons.primary.url, "_blank")}
-          >
-            {content.buttons.primary.title} <i class="fa-solid fa-location-arrow"></i>
-          </button>
+          <a href={content.buttons.primary.url} target="_blank" rel="me noopener noreferrer">
+            <button className={`button ${button.primary}`}>
+              {content.buttons.primary.title} <i className="fa-solid fa-location-arrow"></i>
+            </button>
+          </a>
             {/* <button  className={`button ${button.secondary} leaveSite`}
             onClick={()=>window.open(content.buttons.tertiary.url, "_black")}
             >{content.buttons.tertiary.title}</button> */}
-           <a href="/img/vansh kumar resume.pdf" target="_blank"> <button  className={`button ${button.secondary}`}
-            >{content.buttons.tertiary.title} <i class="fa-solid fa-location-arrow"></i></button></a>
+           <a href="/img/vansh kumar resume.pdf" target="_blank" rel="noopener noreferrer"> <button  className={`button ${button.secondary}`}
+            >{content.buttons.tertiary.title} <i className="fa-solid fa-location-arrow"></i></button></a>
+          <a href={content.buttons.content.url} target="_blank" rel="me noopener noreferrer"> <button className={`button ${button.secondary}`}
+            >{content.buttons.content.title} <i className="fa-brands fa-instagram"></i></button></a>
         </section>
       </Container>
       <HeroBg theme="bg-color-1" />

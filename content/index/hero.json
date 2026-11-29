@@ -1,6 +1,6 @@
 {
 	"intro": {
-		"start": "const name = Vansh kumar;",
+		"start": "const name = Vansh Kumar (vanshx);",
 		"mid": "const Profession = Software & IoT Engineer;",
 		"end": "const hobby = Content creation;",
 		"speed": 60,
@@ -12,11 +12,11 @@
 	},
 
 	"header": {
-		"name": "Vansh kumar.",
+		"name": "Vansh Kumar.",
 		"usp": "I design and build meaningful experiences."
 	},
 
-	"paragraph": "A passionate software & IoT engineer, combines technical expertise with innovative problem-solving to deliver robust solutions. I've built the products that are being used by indian railway.",
+	"paragraph": "Vansh Kumar (vanshx) is a full stack MERN developer and software & IoT engineer who combines technical expertise with innovative problem-solving to deliver robust solutions. I've built products that are being used by Indian Railway, and I create content on Instagram as @kumar_vanshx.",
 
 	"buttons": {
 		"primary": {
@@ -30,8 +30,8 @@
             "leaveSite": "true"
         },
 		"content": {
-            "title": "Content",
-            "url": "https://www.dropbox.com/scl/fi/23zjfe34fday9ttmeubux/vanshResume.pdf?rlkey=8q9f7vz81dlqjpa9q2p8lfwgh&st=3hqhdzy4&dl=0",
+            "title": "Instagram",
+            "url": "https://www.instagram.com/kumar_vanshx/",
             "leaveSite": "true"
         }
 	}
