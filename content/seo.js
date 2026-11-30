@@ -24,7 +24,7 @@ export const personSchema = {
 	'@type': 'Person',
 	'@id': `${SITE_URL}/#person`,
 	name: 'Vansh Kumar',
-	alternateName: ['vanshx', 'Kumar Vansh', 'Vansh Kumar vanshx', 'kumar_vanshx'],
+	alternateName: ['vanshx', 'Kumar Vansh', 'Vansh Kumar vanshx', 'kumar_vanshx', 'vansh kumar SDE', 'vansh kumar software engineer', 'vanshx content creator', 'vansh contend creator'],
 	url: SITE_URL,
 	image: OG_IMAGE,
 	jobTitle: 'Full Stack Developer & Software Engineer',
