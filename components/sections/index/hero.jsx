@@ -82,15 +82,12 @@ export default function Hero() {
             {content.paragraph}
           </p>
         </section>
-        <section>
+        <section style={{"display": "flex", "flexWrap":"wrap","gap": 10}}>
           <a href={content.buttons.primary.url} target="_blank" rel="me noopener noreferrer">
             <button className={`button ${button.primary}`}>
               {content.buttons.primary.title} <i className="fa-solid fa-location-arrow"></i>
             </button>
           </a>
-            {/* <button  className={`button ${button.secondary} leaveSite`}
-            onClick={()=>window.open(content.buttons.tertiary.url, "_black")}
-            >{content.buttons.tertiary.title}</button> */}
            <a href="/img/vansh kumar resume.pdf" target="_blank" rel="noopener noreferrer"> <button  className={`button ${button.secondary}`}
             >{content.buttons.tertiary.title} <i className="fa-solid fa-location-arrow"></i></button></a>
           <a href={content.buttons.content.url} target="_blank" rel="me noopener noreferrer"> <button className={`button ${button.secondary}`}

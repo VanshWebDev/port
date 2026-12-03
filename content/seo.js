@@ -9,6 +9,7 @@ export const DEFAULT_DESCRIPTION =
 	'Vansh Kumar, also known as vanshx, is a Full Stack MERN developer and software & IoT engineer (React, Next.js, Node.js, MongoDB, AWS). Explore projects built for Indian Railway, and follow vanshx content on Instagram.'
 
 export const OG_IMAGE = `${SITE_URL}/img/preview.png`
+export const SITE_LOGO = `${SITE_URL}/favicon/android-chrome-512x512.png`
 
 // Every profile you own. Google uses these to connect vanshx.com with you.
 export const SOCIAL_PROFILES = [
@@ -44,5 +45,6 @@ export const websiteSchema = {
 	alternateName: ['vanshx', 'vanshx.com'],
 	url: SITE_URL,
 	inLanguage: 'en',
+	image: SITE_LOGO,
 	publisher: { '@id': `${SITE_URL}/#person` },
 }
